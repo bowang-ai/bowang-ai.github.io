@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Bo Wang, Ph.D. student at Fudan University, currently at Nex-AGI. Research on agents, continual learning, and memory.">
+  <meta name="description" content="Bo Wang, Ph.D. student at Fudan University, currently at Nex-AGI. Research on agents, continual learning, memory, and post-training RL.">
   <title>Bo Wang (王博)</title>
   <link rel="icon" href="monogram.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="zh-CN" href="zh.html">
   <link rel="preload" as="font" href="lato-regular.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261218">
+  <link rel="stylesheet" href="style.css?v=20261218b">
   <script src="main.js" defer></script>
 </head>
 <body>
 <main id="top">
   <header>
-    <h1>Bo Wang <span lang="zh-CN">（王博）</span></h1>
+    <h1>Bo Wang <span lang="zh-CN">(王博)</span></h1>
     <a class="portrait preview" href="bo-wang.jpg" aria-label="View full portrait of Bo Wang">
       <img src="bo-wang.jpg" width="1280" height="1920" alt="Bo Wang by a lake" fetchpriority="high">
     </a>
     <div class="intro">
-        <p>I’m a Ph.D. student in Computer Science at <a href="https://www.fudan.edu.cn/">Fudan University</a>, advised by Prof. <a href="https://xpqiu.github.io/">Xipeng Qiu</a>. I’m currently at <a href="https://nex-agi.com/n1/en/">Nex-AGI</a>.</p>
-        <p>I’m probably more of a <em>dreamer</em> than a traditional researcher. My projects often start with a question like “What if AI could learn from yesterday’s mistakes?” I follow it into a new field, learn what I need, and find a small way to contribute. I hope those pieces will eventually add up to the AI I imagine. I care more about what I’ve come to understand than how many papers I’ve published.</p>
-        <p>I keep coming back to <strong>agents, continual learning, and memory</strong>. I want to build things that are both interesting and useful. Right now, I’m exploring how to build shared memory for organizations and how people and AI can work together more efficiently.</p>
-        <p>I’m grateful for the friends I’ve made along the way. If you enjoy thinking about these questions too, drop me a line at <a href="mailto:oliver.b.wang2001@gmail.com">oliver.b.wang2001@gmail.com</a>.</p>
-        <nav aria-label="Profile links"><span><a href="https://scholar.google.com/citations?user=Q8xj86EAAAAJ&amp;hl=en">Google Scholar</a> <span class="div" aria-hidden="true">/</span> <a href="Bo-Wang-CV.pdf">CV</a></span> <span class="div" aria-hidden="true">/</span> <span><a href="https://x.com/bo_wang39720">Twitter (X)</a> <span class="div" aria-hidden="true">/</span> <a href="https://www.xiaohongshu.com/user/profile/638aa6ec000000001f017610">Xiaohongshu</a> <span class="div" aria-hidden="true">/</span> <a href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a></span></nav>
+        <p>I’m a Ph.D. student in Computer Science at <a href="https://www.fudan.edu.cn/">Fudan University</a>, advised by Prof. <a href="https://xpqiu.github.io/">Xipeng Qiu</a>, and I’m currently at <a href="https://nex-agi.com/n1/en/">Nex-AGI</a> working on agentic AI.</p>
+        <p>I’m probably more of a <em>dreamer</em> than a traditional researcher. Most of my projects start with a simple question like, “What if AI could learn from yesterday’s mistakes?” I follow it into whichever area it leads, learn what I need, and build something concrete to test it. I care far more about what I’ve come to understand than how many papers I’ve published.</p>
+        <p>Along the way, my work has moved up the stack—from pre-training and building tokenizers for <a href="https://github.com/InternLM/InternLM">InternLM</a> and InternLM2, to post-training and RL theory (NeurIPS, ICML, ACL), and now to <strong>agents, continual learning, and memory</strong>, including leading <a href="#context">ContextWeave</a> during my internship at ByteDance Lark. Right now, I’m focused on shared memory for organizations and making multi-turn human–AI collaboration genuinely effortless.</p>
+        <p>I’m grateful for the friends and collaborators I’ve met along the way. If you enjoy thinking about these questions too—or want to collaborate—drop me a line at <a href="mailto:oliver.b.wang2001@gmail.com">oliver.b.wang2001@gmail.com</a>.</p>
+        <nav aria-label="Profile links"><span><a href="https://scholar.google.com/citations?user=Q8xj86EAAAAJ&amp;hl=en">Google Scholar</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/obangw">GitHub</a> <span class="div" aria-hidden="true">/</span> <a href="Bo-Wang-CV.pdf">CV</a></span> <span class="div" aria-hidden="true">/</span> <span><a href="https://x.com/bo_wang_oliver">Twitter (X)</a> <span class="div" aria-hidden="true">/</span> <a href="https://www.xiaohongshu.com/user/profile/638aa6ec000000001f017610">RedNote</a> <span class="div" aria-hidden="true">/</span> <a href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a></span></nav>
     </div>
   </header>
 
@@ -32,7 +32,7 @@
     <ul class="history">
       <li><strong>[Dec. 2026]</strong> In <em><a href="https://huggingface.co/papers/2612.11568">What Matters Right Now?</a></em> we ask whether AI assistants can predict which part of a reply the user will focus on next.</li>
       <li><strong>[2026]</strong> During my internship on ByteDance’s Lark team, I led <a href="#context">ContextWeave</a>, an infiniteRL project on evaluating agent memory over months of real work. The paper received high scores from the ICLR reviewers.</li>
-      <li><strong>[2025]</strong> I got to explore reinforcement learning with a fantastic group of younger students in our lab. We called ourselves <strong>infiniteRL</strong>. I still think that’s pretty cool! In a single year, we published two papers at CCF-A venues and one at a CCF-B venue.</li>
+      <li><strong>[2025]</strong> I got to explore reinforcement learning with a fantastic group of younger students in our lab. We called ourselves <strong>infiniteRL</strong>. I still think that’s pretty cool! In a single year, we shipped three papers at ACL, ICML, and EMNLP.</li>
       <li><strong>[2025]</strong> NeurIPS accepted <a href="#implicit">Implicit Reward as the Bridge</a>, and EMNLP accepted <a href="#rearank">REARANK</a>. Implicit Reward is one of my favorite projects. I love how well the theory and experiments came together. So much of what I know about post-training came from working on that paper. I’m still a little bummed we didn’t win an award, haha.</li>
       <li><strong>[2024]</strong> <a href="#memory">In-Memory Learning</a> sparked my interest in agents and memory. We asked how much an agent could learn just by writing and revising its own notes.</li>
       <li><strong>[2023–24]</strong> I started out on the <a href="https://github.com/InternLM/InternLM">InternLM</a> team at Shanghai AI Laboratory, one of the first teams in China to train large language models. I helped train both models and built the tokenizers for InternLM and InternLM2. I still have lots of ideas for tokenizers that I’d love to try, but it seems the time isn’t quite right yet.</li>
@@ -118,24 +118,6 @@
       <li>Probability and Statistics (2024–2025)</li>
       <li>Neural Network and Deep Learning (2022–2023)</li>
     </ul>
-  </section>
-
-  <section id="visitors" aria-labelledby="visitors-title">
-    <div class="visitor-heading">
-      <h2 id="visitors-title">Visitor Map</h2>
-      <span>Since December 18, 2026</span>
-    </div>
-    <div class="visitor-overview">
-      <div class="visitor-map" role="group" aria-label="Visitor Map">
-        <a href="https://info.flagcounter.com/LGqI"><img src="https://s05.flagcounter.com/map/LGqI/size_m/txt_1766AC/border_FFFFFF/pageviews_0/viewers_3/flags_0/" alt="Flag Counter" border="0"></a>
-      </div>
-      <div class="visitor-counts">
-        <h3>Visitors by country and region</h3>
-        <a href="https://info.flagcounter.com/LGqI"><img src="https://s05.flagcounter.com/countxl/LGqI/bg_FFFFFF/txt_193C5C/border_FFFFFF/columns_2/maxflags_12/viewers_3/labels_1/pageviews_0/flags_0/percent_0/" alt="Free counters!" border="0"></a>
-        <p><a href="https://info.flagcounter.com/LGqI">View all locations</a></p>
-      </div>
-    </div>
-    <p class="visitor-note"><a href="https://s05.flagcounter.com/privacy.html">Flag Counter</a> estimates location by IP address and counts each IP once every 24 hours.</p>
   </section>
 
   <footer><a href="#top">Back to top</a>
